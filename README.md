@@ -16,19 +16,15 @@ iPhone 16 Plus 호환형 UV 살균·전면 LED 조명·거치대 기능을 갖�
 ## 📂 프로젝트 구조
 
 ```
-├── data/                         # 데이터 저장 폴더
-│   ├── after/                    # 전처리된 데이터
-│   │   ├── data_optimization_candidate.xlsx   # 후보지 데이터
-│   │   ├── data_optimization_demand.xlsx      # 수요지 데이터
-│   │   ├── data_optimization_distance.xlsx    # 후보지와 수요지 간 거리 데이터
-│   │   ├── hj_df2.csv                         # 시군구별 데이터
-│   │   ├── 학교통합정보_cleaned.csv            # 학교 데이터
-├── modeling/                      
-│   ├── cluster_shap.ipynb                     # 클러스터링 및 SHAP 분석 코드
-│   ├── optimization_updated.ipynb             # 입지 최적화 구현 코드
-│   ├── str.py                                 # 의사결정 대시보드 구현 코드
-├── README.md                      # 프로젝트 설명
-├── [SATIMA] 지역별 사교육 현황 분석과 학습자원 최적화_SHAP 기반 인사이트와 입지 최적화 모델 적용.pdf # 프로젝트 발표 자료
+├── CAD/                                     # 3D model 저장 폴더
+│   ├── LED_light.prt                        # LED 조명 모델
+│   ├── LED_ring.prt                         # LED 조명 틀 모델
+│   ├── nasa.prt                             # 고정용 십자 기둥 모델
+│   ├── real fit split_top.prt               # 휴대폰 케이스 윗부분 모델
+│   ├── real fit split_under.prt             # 휴대폰 케이스 아랫부분 모델
+│   ├── split_lightbase_port_button.prt      # UV-LED 조명 베이스 모델
+│   ├── UV_light.prt                         # UV 조명 모델
+│   ├── UV_ring.prt                          # UV 조명 틀 모델
 ```
 
 ## 🎯 프로젝트 과정 
